@@ -1,0 +1,1 @@
+{"at": "2026-11-30T14:00:47+00:00", "field": "flow_signals_per_day", "first_seen": "2026-11-30", "id": "D-0035", "model": 3.5, "model_src": "src/common.py FLOW_RATE_SPENT (docs/findings/F01-spent-baseline.md)", "observed": "93 FLOW signals over 57 full days", "observed_src": "journal/live/ sealed day-files"}
